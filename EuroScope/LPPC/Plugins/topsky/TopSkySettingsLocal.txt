@@ -1,0 +1,68 @@
+Setup_AutoSignIn=1
+Color_Preactive_Map=185,185,185
+Color_Active_Sector=45,47,48
+Color_Inactive_Sector=54,58,61
+Color_Active_RD_Infill_Map=92,90,91
+//(e os numeros delas da mesma cor da linha, em vez de verdes)
+Color_Preactive_Text_Map=185,185,185
+Areas_Label_Font=LPFR Areas
+Areas_Label_FontSize=14
+//Numeros do mapa (altitudes minimas) na mesma letra
+Maps_Font=LPFR Sans
+System_GUI_Font_6=Lucida Sans Unicode
+System_GUI_Font_6_Size=24
+System_GUI_Font_6_Style=400,0,0,0
+//Zonas (restricoes): usar so o ficheiro TopSkyAreas.txt do PC, com as correcoes (Sevilha/LED121, etc.).
+//O ficheiro do GitHub do LPPC substituia-o ao arrancar. O que esse ficheiro tinha de novo ja foi copiado para o do PC.
+Areas_URL=
+Window_Clock=0
+//(posicoes mais acima: o ecra do radar aqui tem ~885 px de altura e as janelas ficavam fora do ecra)
+Window_MsgIn=0,0,690
+//(v158: fechada ao entrar e ao lado da Message Window do LPFR Tools; abre-se em Tools quando for precisa)
+Window_CPDLC_Current=0,565,763
+Window_CPDLC_MaxChars=10
+Window_CPDLC_History=0
+//v100: a Lost List passa a ser a do plugin LPFR Tools (abre sozinha); a do TopSky nao abre
+List_Lost_Auto=0
+//(os VFR: o plugin LPFR Tools, a partir da v188, junta os alertas deles aos do TopSky)
+STCA_Uncontrolled=1
+STCA_AlertSound=1
+Color_Urgency=250,30,28
+STCA_UseCFL=0
+STCA_LinPred_PredictionTime=80
+//(estado,x,y,largura,altura; pode-se arrastar e fechar como as outras janelas do TopSky)
+Window_CARD=0,5,640,330,170
+//Sem "flight plan tracks" (avioes calculados pelo plano de voo, sem radar): senao apareciam no aeroporto antes de descolar
+System_FPASD=0
+//v155: janelas que abriam sozinhas e era preciso fechar sempre: ficam fechadas (abrem-se na barra do TopSky quando forem precisas)
+Window_SAP=0,1592,850
+Window_ASM=0,200,200,610,270
+Window_UpperWinds=0,1150,300
+Window_NOTAM=0,700,300,400
+//v147: Radar Menu com o botao direito num sitio vazio do mapa (o plugin LPFR Tools v133 carrega na tecla F24)
+Shortcut_RadarMenu_Combo=0x00
+Shortcut_RadarMenu=0x87
+//v175: plano militar do dia (Beja, etc.): vem do ficheiro que o plugin LPFR Tools escreve (o plano oficial da vACC, descarregado de 5 em 5 min).
+//Assim o radar grande e o segundo radar tem sempre as mesmas restricoes ativas.
+HTTP_AUP_URL=.\TopSkyAUP.txt
+//v175: o circulo de 50 NM a volta de Lisboa nao existe no radar de Faro (continua nas posicoes de Lisboa)
+Setup_HideMap=APPLIS2\arc_50
+//(um destino por linha: com LPPT,LPCS na mesma linha o TopSky nunca os reconhece. As seccoes por posicao ficam sempre no fim do ficheiro)
+[LPFR_]
+//v187: MSAW ligado nas posicoes de Faro: aparece MSAW por cima do indicativo quando um IFR esta, ou vai estar dentro de 1 minuto, abaixo da altitude minima do sitio onde anda.
+//As altitudes e as zonas sem aviso (aeroporto e finais 10 e 28) sao as do ficheiro TopSkyMSAW.txt da vACC. Sem aviso: VFR, aproximacoes visuais e voos que nao dizem respeito a Faro.
+MSAW=1
+MSAW_PredictionTime=60
+MSAW_VFR=0
+MSAW_Filter=1
+MSAW_AppInhibit=1
+Setup_Informed=*:VATZI:LPPT:1
+Setup_Informed=*:VATZI:LPCS:1
+Setup_HideMap=ENVR\rivers
+[LPFR_APP]
+Setup_LoadMap=APPFAR\obst_faro
+Setup_LoadMap=APPFAR\rep_faro
+[LPPT_]
+Setup_LoadMap=APPLIS2\arc_50
+[LPPC_]
+Setup_LoadMap=APPLIS2\arc_50

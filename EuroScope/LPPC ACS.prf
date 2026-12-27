@@ -1,0 +1,77 @@
+Settings	alias	\LPPC\Alias\alias.txt
+Settings	airlines	\LPPC\ICAO\ICAO_Airlines.txt
+Settings	airports	\LPPC\ICAO\ICAO_Airports.txt
+Settings	aircraft	\LPPC\ICAO\ICAO_Aircraft.txt
+Settings	Settingsfile	\LPPC\Settings\General_TopSky.txt
+Settings	AtisFolder	\LPPC\ATIS\atisfiles.txt
+Settings	SettingsfileSYMBOLOGY	\LPPC\Settings\Symbology_TopSky.txt
+Settings	SettingsfileVOICE	\LPPC\Settings\VoiceChannels.txt
+Settings	SettingsfilePROFILE	\LPPC\Settings\Settings.txt
+Settings	SettingsfileTAGS	\LPPC\Settings\Tags_TopSky.txt
+Settings	SettingsfileSIL	\LPPC\Settings\SectorInboundList_TopSky.txt
+Settings	SettingsfileSEL	\LPPC\Settings\SectorExitList_TopSky.txt
+Settings	SettingsfileDEP	\LPPC\Settings\DepartureList_TopSky_ACS.txt
+Settings	SettingsfileARR	\LPPC\Settings\ArrivalList.txt
+Settings	SettingsfileFP	\LPPC\Settings\FPList_TopSky.txt
+Settings	SettingsfilePLUGINS	\LPPC\Settings\Plugins_ACS.txt
+Settings	SettingsfileSCREEN	\LPPC\Settings\Screen_TopSky.txt
+Settings	SettingsfileCONFLICT	\LPPC\Settings\Conflict_TopSky.txt
+Settings	SettingsfileVCCS	\LPPC\Settings\VCCS.txt
+Settings	SettingsfilePILOTING	\LPPC\Settings\General_TopSky.txt
+Settings	ipaddr	\ipaddr.txt
+Settings	airways	\LPPC\NavData\airway.txt
+Settings	AselKey	5111808
+Settings	FreqKey	3604480
+Plugins	Plugin0	\LPPC\Plugins\topsky\TopSky.dll
+Plugins	Plugin0Display0	Standard ES radar screen
+Plugins	Plugin1	\LPPC\Plugins\GroundRadar\GRplugin.dll
+Plugins	Plugin1Display0	Ground Radar display
+Plugins	Plugin1Display1	Standard ES radar screen
+Plugins	Plugin2	\LPPC\Plugins\AfvEuroScopeBridge.dll
+Plugins	Plugin2Display1	Standard ES radar screen
+Plugins	Plugin2Display0	Ground Radar display
+Plugins	Plugin3	\LPPC\Plugins\LPPCFileChecker\LPPCFileChecker.dll
+Plugins	Plugin3Display0	Standard ES radar screen
+Plugins	Plugin3Display1	Ground Radar display
+Plugins	Plugin4	\LPPC\Plugins\RwyManager\RunwayManagerPlugin.dll
+Plugins	Plugin4Display0	Ground Radar display
+ASRFastKeys	1	LPPC\ASR\CCLIS.asr
+ASRFastKeys	4	LPPC\ASR\TWRSAN.asr
+ASRFastKeys	5	LPPC\ASR\ADC.asr
+ASRFastKeys	6	LPPC\ASR\TWRFUN.asr
+ASRFastKeys	7	LPPC\ASR\TWRFAR.asr
+ASRFastKeys	8	LPPC\ASR\TWRLIS.asr
+ASRFastKeys	9	LPPC\ASR\TWRPRT.asr
+RecentFiles	Recent2	\LPPC\ASR\TWRFAR.asr
+RecentFiles	Recent3	LPPC\ASR\TWRFAR.asr
+RecentFiles	Recent4	\LPPC ACS.prf
+RecentFiles	Recent5	LPPC\ASR\CCLIS.asr
+RecentFiles	Recent6	LPPC\ASR\ADC.asr
+Sounds	Sound0	\LPPC\Sounds\handoff_request.wav
+Sounds	Sound1	\LPPC\Sounds\handoff_accept.wav
+Sounds	Sound2	\LPPC\Sounds\conflict_alert.wav
+Sounds	Sound3	\LPPC\Sounds\radio_message.wav
+Sounds	Sound4	\LPPC\Sounds\private_message.wav
+Sounds	Sound5	\LPPC\Sounds\atc_message.wav
+Sounds	Sound6	\LPPC\Sounds\broadcast_message.wav
+Sounds	Sound7	\LPPC\Sounds\landline_request.wav
+Sounds	Sound8	\LPPC\Sounds\supervisor_message.wav
+Sounds	Sound9	\LPPC\Sounds\connected.wav
+Sounds	Sound10	\LPPC\Sounds\disconnected.wav
+Sounds	Sound11	\LPPC\Sounds\ongoing_request.wav
+Sounds	Sound12	\LPPC\Sounds\ongoing_accepted.wav
+Sounds	Sound13	\LPPC\Sounds\ongoing_refused.wav
+Sounds	Sound14	\LPPC\Sounds\ongoing_manual.wav
+Sounds	Sound15	\LPPC\Sounds\new_atis.wav
+Sounds	Sound16	\LPPC\Sounds\handoff_refused.wav
+Sounds	Sound17	\LPPC\Sounds\pointout.wav
+Sounds	Sound18	\LPPC\Sounds\startup.wav
+Settings	sector	\LPPC-Package_20261224175702-261301-0001.sct
+RecentFiles	Recent7	LPPC\ASR\TWRPRT.asr
+RecentFiles	Recent1	\LPPC\ASR\CCLIS.asr
+RecentFiles	Recent8	LPPC\ASR\TWRLIS.asr
+RecentFiles	Recent9	LPPC\ASR\TWRFUN.asr
+RecentFiles	Recent10	LPPC\ASR\TWRFUN.asr
+Plugins	Plugin5	\LPPC\Plugins\LPFRTools\LPFRTools_v205.dll
+Plugins	Plugin5Display0	Ground Radar display
+Plugins	Plugin5Display1	Standard ES radar screen

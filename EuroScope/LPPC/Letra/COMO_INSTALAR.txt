@@ -1,0 +1,12 @@
+Letra do radar (EuroScope)
+
+INSTALAR (uma vez so)
+1. Fecha o EuroScope.
+2. Nesta pasta, botao direito em EuroScope.ttf -> "Instalar para todos os utilizadores".
+3. Se o Windows perguntar se queres substituir a letra que ja existe, carrega em Sim.
+4. Abre o EuroScope. Se as letras nao mudarem, reinicia o PC.
+
+As outras duas (LPFR_Areas.ttf e LPFR_Sans.ttf) o plugin poe-nas em uso sozinho.
+
+Ecra do Windows a 125% ou 150%: botao direito em EuroScope.exe -> Propriedades ->
+Compatibilidade -> "Alterar definicoes de PPP elevado" -> visto em "Substituir..." -> Aplicacao.

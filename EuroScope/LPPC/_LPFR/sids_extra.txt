@@ -1,0 +1,3 @@
+; SIDs de Faro que faltam no ficheiro da vACC (o plugin junta-as ao sector).
+; pista  SID  primeiro ponto da rota do plano de voo
+; v187: as de NARTA, BAROK, BEXAL, OSLAD, AMSEL e ORTOP ja nao sao precisas aqui: o plugin mete o ponto da SID (ETTOL ou OKARI) no plano de voo.

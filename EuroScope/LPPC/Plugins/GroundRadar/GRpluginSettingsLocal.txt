@@ -1,0 +1,76 @@
+Color_WForeground=255,255,255
+
+// v115: NAO ir buscar os mapas da vACC a internet (antes o GR usava-os por cima dos nossos se a versao fosse "maior").
+// Aponta para o nosso proprio ficheiro: fica sempre o local. O LPFR Tools avisa quando a vACC mudar os mapas.
+Maps_URL=.\GRpluginMaps.txt
+//You can change the position of the windows in this file. Generally the numbers below are x-coord,y-coord. Ground Radar plugin for EuroScope - Developer Guide.pdf for more details
+//Just remember to remove the // from the left to uncomment the line
+//Example 2715*1527 resolution
+//[LPPT]
+//List_Inbound=21,0,1500,799
+//List_Inbound=03,0,1500,799
+//List_Arrival=1,1760,799
+//List_Alerts=1,1910,36
+//List_Stand=0,1558,36
+//Window_APP=1,2022,707,693,647
+//
+//
+//[LPPR]
+//List_Inbound=17,0,2452,920
+//List_Inbound=35,0,2452,920
+//List_Arrival=1,2190,920
+//List_Alerts=1,1568,36
+//List_Stand=0,1159,36
+//Window_APP=1,990,36,580,580
+//
+//[LPFR]
+//List_Inbound=10,0,2452,920
+//List_Inbound=28,0,2452,920
+//List_Arrival=1,2190,920
+//List_Alerts=1,1568,36
+//List_Stand=0,1159,36
+//Window_APP=1,990,36,580,580
+//
+//[LPMA]
+//List_Inbound=05,0,2452,920
+//List_Inbound=23,0,2452,920
+//List_Arrival=1,2190,920
+//List_Alerts=1,1568,36
+//List_Stand=0,1159,36
+//Window_APP=1,990,36,580,580
+
+// Avioes no chao: o sector tira-os do radar (_LPFR\avioes_no_chao.txt) e no "Pro mode" o radar de solo tambem deixava de receber o
+// transponder deles: ficavam so com um ponto preto, sem etiqueta. Com o Pro mode desligado ve sempre o transponder.
+Equip_ProMode=0
+RawVideo=0
+
+Window_APP_Draw_Scale=0
+Color_APP_Scale=160,160,160
+
+// Cores das etiquetas no radar de solo: partidas a azul (da vACC), chegadas a branco.
+Color_Arrival=255,255,255
+// A janela APP e a do LPFR Tools (etiquetas pretas, stand das chegadas a branco).
+
+[LPFR]
+// v112: a janela APP do Ground Radar fica fechada em Faro; usa-se a janela APP do LPFR Tools
+// (etiquetas sempre pretas, so a stand das chegadas a branco). Para voltar a do GR: apagar esta linha.
+Window_APP=1,0
+Window_APP_Draw_Runways=0
+Window_APP_Draw_Scale=0
+
+// Avioes identificados (SSR/Mode C) ficam so com a bolinha azul; sem transponder aparece um ponto (PSR).
+Airport_SMR_Raw=0
+Airport_SMR_Track=2
+
+// Sem rasto (pontos de historico) atras dos avioes no radar de solo
+Track_HistoryDots_GND=0
+
+// Nada abre sozinho ao entrar no radar de solo (abre-se quando for preciso no menu WINDOW)
+Window_METAR=0
+Window_QNH=0
+Window_RVR=0
+Window_WindRose=28,0
+Window_WindRose=10,0
+List_Stand=0
+List_Arrival=0
+List_Alerts=0
