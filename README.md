@@ -6,6 +6,17 @@ The complete Faro package for EuroScope.
 
 ![LPPC Tools](images/screen-ground.png)
 
+## Install and use, in short
+
+1. First install EuroScope and the official LPPC package of the vACC, and check that they work.
+2. Close EuroScope and extract the zip.
+3. Copy what is in the **EuroScope** folder of the zip to `C:\Program Files (x86)\EuroScope` and accept replacing.
+4. In `LPPC\Letra`, right-click **EuroScope.ttf** > **Install for all users**.
+5. Open EuroScope with the profile **LPPC APS**, wait for **Ready** in the **INFO** tab, close and open again.
+6. When you connect, type your name, CID and password again. The package does not include anybody's data.
+
+## Introduction
+
 ### What it is
 
 **LPPC Tools** has everything you need to control at Faro: maps, plug-in, font, profiles and applications.
@@ -27,9 +38,9 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 | File | What it is for |
 |---|---|
-| `LPPC-Tools-Setup.exe` | Installer. This is the easiest way. |
-| `LPPC-Tools.zip` | Everything in a folder, with this manual and the licences. |
-| `LPPC-Tools-with-bat.zip` | The same, with .bat programs that do some of the steps. |
+| [`LPPC-Tools-Setup.exe`](download/LPPC-Tools-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`LPPC-Tools.zip`](download/LPPC-Tools.zip?raw=true) | Everything in a folder, with this manual and the licences. |
+| [`LPPC-Tools-with-bat.zip`](download/LPPC-Tools-with-bat.zip?raw=true) | The same, with .bat programs that do some of the steps. |
 
 ### Step by step
 
@@ -72,7 +83,6 @@ Install the official LPPC package of the vACC again over it.
 2. In **CONNECT**, choose the profile **LPFR_TMA**. The frequency is **119.130**.
 3. The area turns dark on the map. It works like **LPFR_APP**, but from FL110 to FL240.
 4. A flight assumed by you shows **ASSU FRTMA**. With **LPFR_APP** online, that position stays up to FL100.
-5. If the network does not accept the callsign, connect as **LPFR_U_APP**. It is the same position.
 
 ### Working with another controller
 

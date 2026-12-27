@@ -6,6 +6,17 @@ O pacote completo de Faro para o EuroScope.
 
 ![LPPC Tools](images/screen-ground.png)
 
+## Instalar e usar, em resumo
+
+1. Instala primeiro o EuroScope e o pacote LPPC oficial da vACC, e confirma que funcionam.
+2. Fecha o EuroScope e extrai o zip.
+3. Copia o que está na pasta **EuroScope** do zip para `C:\Program Files (x86)\EuroScope` e aceita substituir.
+4. Em `LPPC\Letra`, botão direito em **EuroScope.ttf** > **Instalar para todos os utilizadores**.
+5. Abre o EuroScope com o perfil **LPPC APS**, espera pelo **Ready** no separador **INFO**, fecha e volta a abrir.
+6. Ao ligar, escreve outra vez o teu nome, CID e palavra-passe. O pacote não traz os dados de ninguém.
+
+## Introdução
+
 ### O que é
 
 O **LPPC Tools** traz tudo o que é preciso para controlar em Faro: mapas, plugin, letra, perfis e aplicações.
@@ -27,9 +38,9 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 | Ficheiro | Para que serve |
 |---|---|
-| `LPPC-Tools-Setup.exe` | Instalador. É a maneira mais fácil. |
-| `LPPC-Tools.zip` | Tudo numa pasta, com este manual e as licenças. |
-| `LPPC-Tools-with-bat.zip` | O mesmo, com programas .bat que fazem alguns passos. |
+| [`LPPC-Tools-Setup.exe`](download/LPPC-Tools-Setup.exe?raw=true) | Instalador. É a maneira mais fácil. |
+| [`LPPC-Tools.zip`](download/LPPC-Tools.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
+| [`LPPC-Tools-with-bat.zip`](download/LPPC-Tools-with-bat.zip?raw=true) | O mesmo, com programas .bat que fazem alguns passos. |
 
 ### Passo a passo
 
@@ -72,7 +83,6 @@ Instala outra vez o pacote LPPC oficial da vACC por cima.
 2. Em **CONNECT**, escolhe o perfil **LPFR_TMA**. A frequência é **119.130**.
 3. A zona fica escura no mapa. Trabalha como o **LPFR_APP**, mas do FL110 ao FL240.
 4. Um voo assumido por ti mostra **ASSU FRTMA**. Com o **LPFR_APP** ligado, ele fica até ao FL100.
-5. Se a rede não aceitar o indicativo, liga como **LPFR_U_APP**. É a mesma posição.
 
 ### Trabalhar com outro controlador
 
