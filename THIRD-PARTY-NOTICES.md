@@ -1,6 +1,6 @@
 # Third-party notices
 
-**LPFR Tools** is (c) 2026-2027 Pedro Pinto. It is distributed under the GNU General Public License, version 3 (see LICENSE). It uses the following work of other people.
+**LPPC Tools** is (c) 2026-2027 Pedro Pinto. It is distributed under the GNU General Public License, version 3 (see LICENSE). It uses the following work of other people.
 
 ## Fonts
 

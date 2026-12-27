@@ -16,7 +16,7 @@ static const ModName g_modN[] = {
     { "deparrlist", "DEP ARR List", MD_ARR }, { "deparrtimer", "DEP ARR Timer", MD_TIM }, { "routesandvectors", "Routes and Vectors", MD_RTE | MD_EXT }, { "vfrroutes", "VFR Routes", MD_VFR | MD_RTE },
     { "cpdlclabels", "CPDLC Labels", MD_CPD }, { "messagewindow", "Message Window", MD_MSG }, { "metarbar", "METAR Bar", MD_MET }, { "notamwindow", "NOTAM Window", MD_NOT }, { "trafficbeyondrange", "Traffic Beyond Range", MD_TRF }, { "activepositions", "Active Positions", MD_POS },
     { "airportwind", "Airport Wind", MD_APPS }, { "runwaymanager", "Runway Manager", MD_APPS }, { "arrivalsdepartures", "Arrivals Departures", MD_APPS }, { "lpfratis", "LPFR ATIS", MD_ATIS }, { "lpfrappwindow", "LPFR APP Window", MD_APPW } };   // estas tres so dizem as aplicacoes (.exe) em que aeroporto se esta
-static int g_md = MD_ALL; static const char *g_mdName = "LPFR Tools";
+static int g_md = MD_ALL; static const char *g_mdName = "LPPC Tools";
 static bool M(int m) { return (g_md & m) != 0; }
 static bool MA() { return g_md == MD_ALL; }                                // o plugin completo: so ele muda teclas, rato e barras do EuroScope
 extern "C" {

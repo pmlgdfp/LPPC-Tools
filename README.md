@@ -1,14 +1,14 @@
-# LPFR Tools
+# LPPC Tools
 
 The complete Faro package for EuroScope.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/LPFR-Tools-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/LPPC-Tools-Manual-EN.pdf)
 
-![LPFR Tools](images/screen-ground.png)
+![LPPC Tools](images/screen-ground.png)
 
 ### What it is
 
-**LPFR Tools** has everything you need to control at Faro: maps, plug-in, font, profiles and applications.
+**LPPC Tools** has everything you need to control at Faro: maps, plug-in, font, profiles and applications.
 
 ### What it is for
 
@@ -27,10 +27,9 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 | File | What it is for |
 |---|---|
-| [`LPFR-Tools-Setup.exe`](download/LPFR-Tools-Setup.exe?raw=true) | Installer. This is the easiest way. |
-| [`LPFR-Tools.zip`](download/LPFR-Tools.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`LPFR_Faro_EuroScope_sem_bat.zip`](download/LPFR_Faro_EuroScope_sem_bat.zip?raw=true) | The package. Only files to copy. |
-| [`LPFR_Faro_EuroScope.zip`](download/LPFR_Faro_EuroScope.zip?raw=true) | The same, with .bat programs that do some of the steps. |
+| `LPPC-Tools-Setup.exe` | Installer. This is the easiest way. |
+| `LPPC-Tools.zip` | Everything in a folder, with this manual and the licences. |
+| `LPPC-Tools-with-bat.zip` | The same, with .bat programs that do some of the steps. |
 
 ### Step by step
 
@@ -117,7 +116,7 @@ Install the official LPPC package of the vACC again over it.
 |---|---|
 | Windows does not let you open the file. | Right-click the file > **Properties** > tick **Unblock** > **OK**. |
 
-If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/LPFR-Tools/issues).
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/LPPC-Tools/issues).
 
 ## Source code
 

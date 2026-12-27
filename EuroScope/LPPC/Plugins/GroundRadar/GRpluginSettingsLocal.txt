@@ -1,7 +1,7 @@
 Color_WForeground=255,255,255
 
 // v115: NAO ir buscar os mapas da vACC a internet (antes o GR usava-os por cima dos nossos se a versao fosse "maior").
-// Aponta para o nosso proprio ficheiro: fica sempre o local. O LPFR Tools avisa quando a vACC mudar os mapas.
+// Aponta para o nosso proprio ficheiro: fica sempre o local. O LPPC Tools avisa quando a vACC mudar os mapas.
 Maps_URL=.\GRpluginMaps.txt
 //You can change the position of the windows in this file. Generally the numbers below are x-coord,y-coord. Ground Radar plugin for EuroScope - Developer Guide.pdf for more details
 //Just remember to remove the // from the left to uncomment the line
@@ -49,10 +49,10 @@ Color_APP_Scale=160,160,160
 
 // Cores das etiquetas no radar de solo: partidas a azul (da vACC), chegadas a branco.
 Color_Arrival=255,255,255
-// A janela APP e a do LPFR Tools (etiquetas pretas, stand das chegadas a branco).
+// A janela APP e a do LPPC Tools (etiquetas pretas, stand das chegadas a branco).
 
 [LPFR]
-// v112: a janela APP do Ground Radar fica fechada em Faro; usa-se a janela APP do LPFR Tools
+// v112: a janela APP do Ground Radar fica fechada em Faro; usa-se a janela APP do LPPC Tools
 // (etiquetas sempre pretas, so a stand das chegadas a branco). Para voltar a do GR: apagar esta linha.
 Window_APP=1,0
 Window_APP_Draw_Runways=0

@@ -18,13 +18,13 @@ Areas_URL=
 Window_Clock=0
 //(posicoes mais acima: o ecra do radar aqui tem ~885 px de altura e as janelas ficavam fora do ecra)
 Window_MsgIn=0,0,690
-//(v158: fechada ao entrar e ao lado da Message Window do LPFR Tools; abre-se em Tools quando for precisa)
+//(v158: fechada ao entrar e ao lado da Message Window do LPPC Tools; abre-se em Tools quando for precisa)
 Window_CPDLC_Current=0,565,763
 Window_CPDLC_MaxChars=10
 Window_CPDLC_History=0
-//v100: a Lost List passa a ser a do plugin LPFR Tools (abre sozinha); a do TopSky nao abre
+//v100: a Lost List passa a ser a do plugin LPPC Tools (abre sozinha); a do TopSky nao abre
 List_Lost_Auto=0
-//(os VFR: o plugin LPFR Tools, a partir da v188, junta os alertas deles aos do TopSky)
+//(os VFR: o plugin LPPC Tools, a partir da v188, junta os alertas deles aos do TopSky)
 STCA_Uncontrolled=1
 STCA_AlertSound=1
 Color_Urgency=250,30,28
@@ -39,10 +39,10 @@ Window_SAP=0,1592,850
 Window_ASM=0,200,200,610,270
 Window_UpperWinds=0,1150,300
 Window_NOTAM=0,700,300,400
-//v147: Radar Menu com o botao direito num sitio vazio do mapa (o plugin LPFR Tools v133 carrega na tecla F24)
+//v147: Radar Menu com o botao direito num sitio vazio do mapa (o plugin LPPC Tools v133 carrega na tecla F24)
 Shortcut_RadarMenu_Combo=0x00
 Shortcut_RadarMenu=0x87
-//v175: plano militar do dia (Beja, etc.): vem do ficheiro que o plugin LPFR Tools escreve (o plano oficial da vACC, descarregado de 5 em 5 min).
+//v175: plano militar do dia (Beja, etc.): vem do ficheiro que o plugin LPPC Tools escreve (o plano oficial da vACC, descarregado de 5 em 5 min).
 //Assim o radar grande e o segundo radar tem sempre as mesmas restricoes ativas.
 HTTP_AUP_URL=.\TopSkyAUP.txt
 //v175: o circulo de 50 NM a volta de Lisboa nao existe no radar de Faro (continua nas posicoes de Lisboa)

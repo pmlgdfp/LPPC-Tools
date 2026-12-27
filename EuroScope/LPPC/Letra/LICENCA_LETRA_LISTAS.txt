@@ -1,4 +1,4 @@
-Letra das listas do LPFR Tools: Courier Bold em pixeis (X11), usada dentro do plugin.
+Letra das listas do LPPC Tools: Courier Bold em pixeis (X11), usada dentro do plugin.
 
 ISO10646-1 extension by Markus Kuhn <mkuhn@acm.org>, 2001-03-20
 

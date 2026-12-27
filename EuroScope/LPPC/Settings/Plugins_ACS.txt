@@ -278,31 +278,31 @@ TopSky plugin:ACList/Traffic Management List 2/m_Column_36:HOLD:5:0:10097:121:0:
 CDM Plugin:CDMWindowPositionX:1307
 CDM Plugin:CDMWindowPositionY:47
 CDM Plugin:CDMMinimized:1
-LPFR Tools:ACList/Departure List/m_Visible:1
-LPFR Tools:ACList/Departure List/m_X:0
-LPFR Tools:ACList/Departure List/m_Y:46
-LPFR Tools:ACList/Departure List/m_LineNumber:0
-LPFR Tools:ACList/Departure List/m_Resizable:1
-LPFR Tools:ACList/Departure List/m_OrderingColumn:1
-LPFR Tools:ACList/Departure List/m_Column_0: C/S:9:0:10021:6:39:1:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_1:FSTS:7:1:6:0:108:0:Runway Manager::Runway Manager
-LPFR Tools:ACList/Departure List/m_Column_2:TSAT:8:1:2:103:0:0:Runway Manager:Runway Manager:
-LPFR Tools:ACList/Departure List/m_Column_3:TTOT:5:0:1:101:0:0:Runway Manager:Runway Manager:
-LPFR Tools:ACList/Departure List/m_Column_4:CTOT:4:0:5:0:0:1:Runway Manager::
-LPFR Tools:ACList/Departure List/m_Column_5:ATYPE:6:1:10028:0:0:1:TopSky plugin::
-LPFR Tools:ACList/Departure List/m_Column_6:WTC:3:1:10032:0:0:0:TopSky plugin::
-LPFR Tools:ACList/Departure List/m_Column_7:FR:3:1:10031:0:0:0:TopSky plugin::
-LPFR Tools:ACList/Departure List/m_Column_8:STD:4:1:1:0:0:1:Ground Radar plugin::
-LPFR Tools:ACList/Departure List/m_Column_9:QNH:4:0:10095:112:112:0:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_10:ADEP:5:1:10007:1001:39:0:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_11:ADES:5:1:10008:1001:39:1:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_12:RWY:3:1:10050:19:155:0:TopSky plugin::TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_13:  SID:7:0:10011:17:155:1:TopSky plugin::TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_14:ASSR:5:1:10041:62:62:1:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_15:CFL:5:1:10049:109:109:1:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_16:RFL:5:1:10006:59:59:0:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:ACList/Departure List/m_Column_17::1:1:10130:27:0:1:TopSky plugin:TopSky plugin:
-LPFR Tools:ACList/Departure List/m_Column_18:STS:10:1:3:13:13:1:Ground Radar plugin:Ground Radar plugin:Ground Radar plugin
-LPFR Tools:ACList/Departure List/m_Column_19:TEXT2:8:1:10059:2:2:1:TopSky plugin:TopSky plugin:TopSky plugin
-LPFR Tools:LFR_GRMAPS:C77CC293
+LPPC Tools:ACList/Departure List/m_Visible:1
+LPPC Tools:ACList/Departure List/m_X:0
+LPPC Tools:ACList/Departure List/m_Y:46
+LPPC Tools:ACList/Departure List/m_LineNumber:0
+LPPC Tools:ACList/Departure List/m_Resizable:1
+LPPC Tools:ACList/Departure List/m_OrderingColumn:1
+LPPC Tools:ACList/Departure List/m_Column_0: C/S:9:0:10021:6:39:1:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_1:FSTS:7:1:6:0:108:0:Runway Manager::Runway Manager
+LPPC Tools:ACList/Departure List/m_Column_2:TSAT:8:1:2:103:0:0:Runway Manager:Runway Manager:
+LPPC Tools:ACList/Departure List/m_Column_3:TTOT:5:0:1:101:0:0:Runway Manager:Runway Manager:
+LPPC Tools:ACList/Departure List/m_Column_4:CTOT:4:0:5:0:0:1:Runway Manager::
+LPPC Tools:ACList/Departure List/m_Column_5:ATYPE:6:1:10028:0:0:1:TopSky plugin::
+LPPC Tools:ACList/Departure List/m_Column_6:WTC:3:1:10032:0:0:0:TopSky plugin::
+LPPC Tools:ACList/Departure List/m_Column_7:FR:3:1:10031:0:0:0:TopSky plugin::
+LPPC Tools:ACList/Departure List/m_Column_8:STD:4:1:1:0:0:1:Ground Radar plugin::
+LPPC Tools:ACList/Departure List/m_Column_9:QNH:4:0:10095:112:112:0:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_10:ADEP:5:1:10007:1001:39:0:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_11:ADES:5:1:10008:1001:39:1:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_12:RWY:3:1:10050:19:155:0:TopSky plugin::TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_13:  SID:7:0:10011:17:155:1:TopSky plugin::TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_14:ASSR:5:1:10041:62:62:1:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_15:CFL:5:1:10049:109:109:1:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_16:RFL:5:1:10006:59:59:0:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:ACList/Departure List/m_Column_17::1:1:10130:27:0:1:TopSky plugin:TopSky plugin:
+LPPC Tools:ACList/Departure List/m_Column_18:STS:10:1:3:13:13:1:Ground Radar plugin:Ground Radar plugin:Ground Radar plugin
+LPPC Tools:ACList/Departure List/m_Column_19:TEXT2:8:1:10059:2:2:1:TopSky plugin:TopSky plugin:TopSky plugin
+LPPC Tools:LFR_GRMAPS:C77CC293
 END

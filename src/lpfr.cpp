@@ -1,4 +1,4 @@
-// LPFR Tools - plugin pessoal para EuroScope (Faro)
+// LPPC Tools - plugin pessoal para EuroScope (Faro)
 //  - Janela "Posicoes Ativas": posicoes de controlo ligadas, com FREQ
 //  - Janela "Tempo ARR/DEP": linha de tempo em segundos (0 em cima):
 //      ARR = tempo ate a soleira (conta para tras a cada segundo, sem saltos de 5 s)
@@ -6,7 +6,7 @@
 // Commands: .LFRPOS (active positions)   .LFRTIMER or .LFRTEMPO (ARR/DEP timer)
 //           .LFRTIMER 180 (scale up to 180 s)
 #include "mini_win.h"
-#define LFR_NAME g_mdName                                              // "LPFR Tools" ou o nome da parte (mod199.h); o nome interno (CPlugIn) e o mesmo
+#define LFR_NAME g_mdName                                              // "LPPC Tools" ou o nome da parte (mod199.h); o nome interno (CPlugIn) e o mesmo
 #include "EuroScopePlugIn.h"
 #include "font_data.h"
 #include "font_list.h"
@@ -298,10 +298,12 @@ static void HandleFn(CPlugIn *pl, int FunctionId, const char *sItemString, RECT 
 
 static int SeqHeight() { return SQ_TB + 2 + g_rowsA * SQ_ROW + 3 + 4 + g_rowsB * SQ_ROW + 1; }
 
+static void SuNome();
 class CLfrPlugin : public CPlugIn {
 public:
     HANDLE hFont, hFont2, hFont3, hFont4, hFont5, hFont6, hFont7;
     CLfrPlugin() : CPlugIn(COMPATIBILITY_CODE, g_mdName, "1.0", "Pedro Pinto", "(c) 2026-2027 Pedro Pinto") {
+        if (MA() && g_std) SuNome();                                       // antes de o EuroScope abrir os ecras
         DWORD nf = 0;
         hFont = AddFontMemResourceEx((void *)g_fontData, (DWORD)sizeof(g_fontData), 0, &nf);
         hFont2 = AddFontMemResourceEx((void *)g_fontList, (DWORD)sizeof(g_fontList), 0, &nf);   // letra das listas
@@ -318,7 +320,7 @@ public:
         g_hook = SetWindowsHookExA(WH_MOUSE, LfrMouseProc, NULL, GetCurrentThreadId());   // roda do rato no radar de solo
         g_kHook = SetWindowsHookExA(WH_KEYBOARD, LfrKeyProc, NULL, GetCurrentThreadId());  // F11: ecra inteiro
         g_msgPl = this; if (!g_barT && (MA() || M(MD_MSG))) g_barT = SetTimer(0, 0, 120, BarTimer); { int v = 0; JanGet(false, "LFR_BAR", v); g_barOn = v == 0; v = 1; JanGet(false, "LFR_AUTO", v); g_auOn = v != 0; v = 1; JanGet(false, "LFR_SYNC", v); g_syOn = v != 0; v = 1; JanGet(false, "LFR_STCA", v); g_cfOn = v != 0; }
-        if (MA()) LfrSay(this, "Message", LFR_NAME, "Loaded (build 205). F11 = full screen. .LFRHELP = list of commands.", true, false, false, false, false); else LfrSay(this, "Message", LFR_NAME, "Loaded.", true, false, false, false, false);
+        if (MA()) LfrSay(this, "Message", LFR_NAME, "Loaded (build 206). F11 = full screen. .LFRHELP = list of commands.", true, false, false, false, false); else LfrSay(this, "Message", LFR_NAME, "Loaded.", true, false, false, false, false);
         if (MA()) LfrSay(this, "Message", LFR_NAME, hFont ? "Radar font loaded (applies to labels after EuroScope restart)" : "Radar font could not be loaded",
                            true, false, false, false, false);
         if (MA()) TsFonts(); if (MA() && g_std) { PrfHeal(this); SpStart(); PrfAll(this); SuStart(); }
