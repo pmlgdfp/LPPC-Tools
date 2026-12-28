@@ -101,6 +101,7 @@ The package has all these tools, already switched on. Each one also has its own 
 | [Ground Traffic Filter](https://github.com/pmlgdfp/Ground-Traffic-Filter) | Aircraft on the ground do not show on the radar |
 | [Traffic Beyond Range](https://github.com/pmlgdfp/Traffic-Beyond-Range) | See aircraft beyond the EuroScope range |
 | [Conflict Alert](https://github.com/pmlgdfp/Conflict-Alert) | Conflict alert between two aircraft |
+| [Altitude Alert](https://github.com/pmlgdfp/Altitude-Alert) | A warning when an aircraft is too low |
 
 ### Maps, routes, colours and font
 
