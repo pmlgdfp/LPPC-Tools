@@ -204,8 +204,10 @@ The package has all these tools, already switched on. Each one also has its own 
 | `.LFRSTCA` | Conflict alert for VFR. |
 | `.LFRAIRPORT XXXX` | Chooses the airport. |
 | `.LFRTIDY` | Arranges the windows of the ground radar. |
+| `.LFRSYNC` | Switches the sharing with the other controllers on or off. |
 | `.LFRAPP` | APP window of the ground radar. |
 | `.LFRATIS` | ATIS window. |
+| `.LFRSYNC` | Switches the sharing with the other controllers on or off. |
 | `.LFRHELP` | Shows all the commands. |
 
 ## If something goes wrong

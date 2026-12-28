@@ -204,8 +204,10 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 | `.LFRSTCA` | Aviso de conflito dos VFR. |
 | `.LFRAIRPORT XXXX` | Escolhe o aeroporto. |
 | `.LFRTIDY` | Arruma as janelas do radar de solo. |
+| `.LFRSYNC` | Liga ou desliga a partilha com os outros controladores. |
 | `.LFRAPP` | Janela APP do radar de solo. |
 | `.LFRATIS` | Janela do ATIS. |
+| `.LFRSYNC` | Liga ou desliga a partilha com os outros controladores. |
 | `.LFRHELP` | Mostra os comandos todos. |
 
 ## Se algo correr mal
