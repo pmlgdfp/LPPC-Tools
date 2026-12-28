@@ -146,7 +146,7 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 | [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | O mapa da aproximação de Faro no radar de solo | ![LPFR-APP-Window](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=) |
 | [LPFR Slots](https://github.com/pmlgdfp/LPFR-Slots) | Slots de descolagem (CTOT) para Faro | ![LPFR-Slots](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Slots/total?label=) |
 | LPFR Auto Clearance | Squawk e nível já dados às partidas de Faro |  |
-| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | Mais uma posição em Faro: LPFR_TMA, 119.130 | ![LPFR-TMA](https://img.shields.io/github/downloads/pmlgdfp/LPFR-TMA/total?label=) |
+| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | Mais uma posição em Faro: LPFR_U_APP, 119.130 | ![LPFR-TMA](https://img.shields.io/github/downloads/pmlgdfp/LPFR-TMA/total?label=) |
 
 ### Aplicações
 
@@ -168,16 +168,16 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 1. Abre o ecrã do radar e usa **Shortcut...** para abrir as janelas.
 2. Clica num avião para ver a Extended Label e escrever-lhe.
 
-### Ligar como LPFR_TMA
+### Ligar como LPFR_U_APP
 
 1. Só na primeira vez: abre o EuroScope com o botão direito > **Executar como administrador**, espera por **Ready** no separador **INFO**, fecha e abre normalmente.
-2. Em **CONNECT**, escolhe o perfil **LPFR_TMA**. A frequência é **119.130**.
+2. Em **CONNECT**, escolhe o perfil **LPFR_U_APP**. A frequência é **119.130**.
 3. A zona fica escura no mapa. Trabalha como o **LPFR_APP**, mas do FL110 ao FL240.
 4. Um voo assumido por ti mostra **ASSU FRTMA**. Com o **LPFR_APP** ligado, ele fica até ao FL100.
 
 ### Trabalhar com outro controlador
 
-1. Com o pacote nos dois, o que um muda nas fitas, nas stands e no ATIS aparece no outro em 1 a 3 segundos.
+1. Com o pacote nos dois, o que um muda nas fitas, nas stands e no ATIS aparece no outro em 1 a 3 segundos. Com GND e TWR ligadas, cada uma só mexe nas suas fitas.
 
 > [!NOTE]
 > Se a vACC lançar um pacote LPPC novo, instala-o e abre o EuroScope duas vezes: o plugin volta a pôr o que falta.

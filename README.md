@@ -146,7 +146,7 @@ The package has all these tools, already switched on. Each one also has its own 
 | [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | The Faro approach map on the ground radar | ![LPFR-APP-Window](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=) |
 | [LPFR Slots](https://github.com/pmlgdfp/LPFR-Slots) | Take-off slots (CTOT) for Faro | ![LPFR-Slots](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Slots/total?label=) |
 | LPFR Auto Clearance | Squawk and level already given to the departures of Faro |  |
-| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | One more position at Faro: LPFR_TMA, 119.130 | ![LPFR-TMA](https://img.shields.io/github/downloads/pmlgdfp/LPFR-TMA/total?label=) |
+| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | One more position at Faro: LPFR_U_APP, 119.130 | ![LPFR-TMA](https://img.shields.io/github/downloads/pmlgdfp/LPFR-TMA/total?label=) |
 
 ### Applications
 
@@ -168,16 +168,16 @@ The package has all these tools, already switched on. Each one also has its own 
 1. Open the radar screen and use **Shortcut...** to open the windows.
 2. Click an aircraft to see the Extended Label and write to it.
 
-### Connecting as LPFR_TMA
+### Connecting as LPFR_U_APP
 
 1. Only the first time: open EuroScope with the right button > **Run as administrator**, wait for **Ready** in the **INFO** tab, close it and open it normally.
-2. In **CONNECT**, choose the profile **LPFR_TMA**. The frequency is **119.130**.
+2. In **CONNECT**, choose the profile **LPFR_U_APP**. The frequency is **119.130**.
 3. The area turns dark on the map. It works like **LPFR_APP**, but from FL110 to FL240.
 4. A flight assumed by you shows **ASSU FRTMA**. With **LPFR_APP** online, that position stays up to FL100.
 
 ### Working with another controller
 
-1. With the package on both, what one changes in the strips, the stands and the ATIS appears on the other in 1 to 3 seconds.
+1. With the package on both, what one changes in the strips, the stands and the ATIS appears on the other in 1 to 3 seconds. With GND and TWR online, each one moves only its own strips.
 
 > [!NOTE]
 > If the vACC releases a new LPPC package, install it and open EuroScope twice: the plug-in puts back what is missing.
