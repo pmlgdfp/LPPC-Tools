@@ -2,14 +2,16 @@
 
 The complete Faro package for EuroScope.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/LPPC-Tools-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/LPPC-Tools/releases/latest) · [Manual in PDF](manual/LPPC-Tools-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/LPPC-Tools/total?label=downloads)
 
 ![LPPC Tools](images/screen-ground.png)
 
 ## Install and use, in short
 
 1. First install EuroScope and the official LPPC package of the vACC, and check that they work.
-2. Download [`LPPC-Tools-Quick.exe`](download/LPPC-Tools-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+2. Download [`LPPC-Tools-Quick.exe`](https://github.com/pmlgdfp/LPPC-Tools/releases/latest/download/LPPC-Tools-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 3. When it says **Done**, open EuroScope with the profile **LPPC APS**, wait for **Ready** in the **INFO** tab, close and open again.
 4. When you connect, type your name, CID and password again. The package does not include anybody's data.
 
@@ -34,14 +36,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/LPPC-Tools/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`LPPC-Tools-Quick.exe`](download/LPPC-Tools-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope and installs, with no questions. |
-| [`LPPC-Tools-Setup.exe`](download/LPPC-Tools-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`LPPC-Tools.zip`](download/LPPC-Tools.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`LPPC-Tools-with-bat.zip`](download/LPPC-Tools-with-bat.zip?raw=true) | The same, with .bat programs that do some of the steps. |
+| [`LPPC-Tools-Quick.exe`](https://github.com/pmlgdfp/LPPC-Tools/releases/latest/download/LPPC-Tools-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope and installs, with no questions. |
+| [`LPPC-Tools-Setup.exe`](https://github.com/pmlgdfp/LPPC-Tools/releases/latest/download/LPPC-Tools-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`LPPC-Tools.zip`](https://github.com/pmlgdfp/LPPC-Tools/releases/latest/download/LPPC-Tools.zip) | Everything in a folder, with this manual and the licences. |
+| [`LPPC-Tools-with-bat.zip`](https://github.com/pmlgdfp/LPPC-Tools/releases/latest/download/LPPC-Tools-with-bat.zip) | The same, with .bat programs that do some of the steps. |
 
 ### The quick way
 
@@ -80,79 +82,79 @@ The package has all these tools, already switched on. Each one also has its own 
 
 ### Lists
 
-| Tool | What it does |
-|---|---|
-| [Departure List](https://github.com/pmlgdfp/Departure-List) | The departure list of your airport |
-| [ETWR List](https://github.com/pmlgdfp/ETWR-List) | Flights that are going to enter your sector |
-| [Sector List](https://github.com/pmlgdfp/Sector-List) | All the flights of your sector in one list |
-| [Traffic Management List](https://github.com/pmlgdfp/Traffic-Management-List) | Sequence of the arrivals, with time and holding |
-| [Uncontrolled List](https://github.com/pmlgdfp/Uncontrolled-List) | Flights that belong to nobody |
-| [Lost List](https://github.com/pmlgdfp/Lost-List) | Flights that lost the radar signal |
+| Tool | What it does | Downloads |
+|---|---|---|
+| [Departure List](https://github.com/pmlgdfp/Departure-List) | The departure list of your airport | ![Departure-List](https://img.shields.io/github/downloads/pmlgdfp/Departure-List/total?label=) |
+| [ETWR List](https://github.com/pmlgdfp/ETWR-List) | Flights that are going to enter your sector | ![ETWR-List](https://img.shields.io/github/downloads/pmlgdfp/ETWR-List/total?label=) |
+| [Sector List](https://github.com/pmlgdfp/Sector-List) | All the flights of your sector in one list | ![Sector-List](https://img.shields.io/github/downloads/pmlgdfp/Sector-List/total?label=) |
+| [Traffic Management List](https://github.com/pmlgdfp/Traffic-Management-List) | Sequence of the arrivals, with time and holding | ![Traffic-Management-List](https://img.shields.io/github/downloads/pmlgdfp/Traffic-Management-List/total?label=) |
+| [Uncontrolled List](https://github.com/pmlgdfp/Uncontrolled-List) | Flights that belong to nobody | ![Uncontrolled-List](https://img.shields.io/github/downloads/pmlgdfp/Uncontrolled-List/total?label=) |
+| [Lost List](https://github.com/pmlgdfp/Lost-List) | Flights that lost the radar signal | ![Lost-List](https://img.shields.io/github/downloads/pmlgdfp/Lost-List/total?label=) |
 
 ### Aircraft and labels
 
-| Tool | What it does |
-|---|---|
-| [Radar Labels](https://github.com/pmlgdfp/Radar-Labels) | Aircraft labels with a font that is easy to read |
-| [Extended Label](https://github.com/pmlgdfp/Extended-Label) | Everything about a flight in a black box |
-| [CPDLC Labels](https://github.com/pmlgdfp/CPDLC-Labels) | See on the callsign who is connected by CPDLC |
-| [Always Callsign](https://github.com/pmlgdfp/Always-Callsign) | The callsign always visible in the label |
-| [Aircraft Symbols](https://github.com/pmlgdfp/Aircraft-Symbols) | Aircraft as small circles, on the radar and on the ground radar |
-| [Ground Traffic Filter](https://github.com/pmlgdfp/Ground-Traffic-Filter) | Aircraft on the ground do not show on the radar |
-| [Traffic Beyond Range](https://github.com/pmlgdfp/Traffic-Beyond-Range) | See aircraft beyond the EuroScope range |
-| [Conflict Alert](https://github.com/pmlgdfp/Conflict-Alert) | Conflict alert between two aircraft |
-| [Altitude Alert](https://github.com/pmlgdfp/Altitude-Alert) | A warning when an aircraft is too low |
+| Tool | What it does | Downloads |
+|---|---|---|
+| [Radar Labels](https://github.com/pmlgdfp/Radar-Labels) | Aircraft labels with a font that is easy to read | ![Radar-Labels](https://img.shields.io/github/downloads/pmlgdfp/Radar-Labels/total?label=) |
+| [Extended Label](https://github.com/pmlgdfp/Extended-Label) | Everything about a flight in a black box | ![Extended-Label](https://img.shields.io/github/downloads/pmlgdfp/Extended-Label/total?label=) |
+| [CPDLC Labels](https://github.com/pmlgdfp/CPDLC-Labels) | See on the callsign who is connected by CPDLC | ![CPDLC-Labels](https://img.shields.io/github/downloads/pmlgdfp/CPDLC-Labels/total?label=) |
+| Always Callsign | The callsign always visible in the label |  |
+| [Aircraft Symbols](https://github.com/pmlgdfp/Aircraft-Symbols) | Aircraft as small circles, on the radar and on the ground radar | ![Aircraft-Symbols](https://img.shields.io/github/downloads/pmlgdfp/Aircraft-Symbols/total?label=) |
+| [Ground Traffic Filter](https://github.com/pmlgdfp/Ground-Traffic-Filter) | Aircraft on the ground do not show on the radar | ![Ground-Traffic-Filter](https://img.shields.io/github/downloads/pmlgdfp/Ground-Traffic-Filter/total?label=) |
+| [Traffic Beyond Range](https://github.com/pmlgdfp/Traffic-Beyond-Range) | See aircraft beyond the EuroScope range | ![Traffic-Beyond-Range](https://img.shields.io/github/downloads/pmlgdfp/Traffic-Beyond-Range/total?label=) |
+| [Conflict Alert](https://github.com/pmlgdfp/Conflict-Alert) | Conflict alert between two aircraft | ![Conflict-Alert](https://img.shields.io/github/downloads/pmlgdfp/Conflict-Alert/total?label=) |
+| [Altitude Alert](https://github.com/pmlgdfp/Altitude-Alert) | A warning when an aircraft is too low | ![Altitude-Alert](https://img.shields.io/github/downloads/pmlgdfp/Altitude-Alert/total?label=) |
 
 ### Maps, routes, colours and font
 
-| Tool | What it does |
-|---|---|
-| [LPFR Radar Map](https://github.com/pmlgdfp/LPFR-Radar-Map) | The radar map of southern Portugal for TopSky |
-| [LPFR Airport Map](https://github.com/pmlgdfp/LPFR-Airport-Map) | The ground of Faro airport for the Ground Radar |
-| [Second Radar](https://github.com/pmlgdfp/Second-Radar) | A second map inside the radar |
-| [Routes and Vectors](https://github.com/pmlgdfp/Routes-and-Vectors) | Route with times, vectors and directs on the map |
-| [VFR Routes](https://github.com/pmlgdfp/VFR-Routes) | The route of VFR flights, with times |
-| [LPPC Airspace Plan](https://github.com/pmlgdfp/LPPC-Airspace-Plan) | The military areas of the day switch on by themselves |
-| [LPPC Map Updates](https://github.com/pmlgdfp/LPPC-Map-Updates) | A warning when the vACC changes the ground maps |
-| [Radar Colours](https://github.com/pmlgdfp/Radar-Colours) | The colours of a modern radar for TopSky and Ground Radar |
-| [Radar Font](https://github.com/pmlgdfp/Radar-Font) | A radar font for EuroScope |
-| [TopSky Fonts](https://github.com/pmlgdfp/TopSky-Fonts) | The numbers of the areas grow with the zoom |
+| Tool | What it does | Downloads |
+|---|---|---|
+| LPFR Radar Map | The radar map of southern Portugal for TopSky |  |
+| [LPFR Airport Map](https://github.com/pmlgdfp/LPFR-Airport-Map) | The ground of Faro airport for the Ground Radar | ![LPFR-Airport-Map](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Airport-Map/total?label=) |
+| [Second Radar](https://github.com/pmlgdfp/Second-Radar) | A second map inside the radar | ![Second-Radar](https://img.shields.io/github/downloads/pmlgdfp/Second-Radar/total?label=) |
+| [Routes and Vectors](https://github.com/pmlgdfp/Routes-and-Vectors) | Route with times, vectors and directs on the map | ![Routes-and-Vectors](https://img.shields.io/github/downloads/pmlgdfp/Routes-and-Vectors/total?label=) |
+| VFR Routes | The route of VFR flights, with times |  |
+| LPPC Airspace Plan | The military areas of the day switch on by themselves |  |
+| LPPC Map Updates | A warning when the vACC changes the ground maps |  |
+| Radar Colours | The colours of a modern radar for TopSky and Ground Radar |  |
+| [Radar Font](https://github.com/pmlgdfp/Radar-Font) | A radar font for EuroScope | ![Radar-Font](https://img.shields.io/github/downloads/pmlgdfp/Radar-Font/total?label=) |
+| [TopSky Fonts](https://github.com/pmlgdfp/TopSky-Fonts) | The numbers of the areas grow with the zoom | ![TopSky-Fonts](https://img.shields.io/github/downloads/pmlgdfp/TopSky-Fonts/total?label=) |
 
 ### Windows, bar, mouse and keyboard
 
-| Tool | What it does |
-|---|---|
-| [Message Window](https://github.com/pmlgdfp/Message-Window) | All the messages in a window with tabs |
-| [METAR Bar](https://github.com/pmlgdfp/METAR-Bar) | METAR, TAF and ATIS letter in the top bar |
-| [NOTAM Window](https://github.com/pmlgdfp/NOTAM-Window) | The NOTAMs of the airports inside the radar |
-| [Airport ATIS](https://github.com/pmlgdfp/Airport-ATIS) | The ATIS of any airport, made and updated by itself |
-| [Radar Clock](https://github.com/pmlgdfp/Radar-Clock) | The radar clock, in UTC |
-| [Active Positions](https://github.com/pmlgdfp/Active-Positions) | Positions online and their frequencies |
-| [Sensor Status](https://github.com/pmlgdfp/Sensor-Status) | State of the radars and other sensors |
-| [Full Screen](https://github.com/pmlgdfp/Full-Screen) | EuroScope in full screen with the F11 key |
-| [Radar Mouse](https://github.com/pmlgdfp/Radar-Mouse) | The mouse as on a radar system |
-| [Radar Keys](https://github.com/pmlgdfp/Radar-Keys) | The F keys as on a radar keyboard |
-| [Airline Callsigns](https://github.com/pmlgdfp/Airline-Callsigns) | The radio names of the airlines that are missing |
+| Tool | What it does | Downloads |
+|---|---|---|
+| [Message Window](https://github.com/pmlgdfp/Message-Window) | All the messages in a window with tabs | ![Message-Window](https://img.shields.io/github/downloads/pmlgdfp/Message-Window/total?label=) |
+| METAR Bar | METAR, TAF and ATIS letter in the top bar |  |
+| NOTAM Window | The NOTAMs of the airports inside the radar |  |
+| [Airport ATIS](https://github.com/pmlgdfp/Airport-ATIS) | The ATIS of any airport, made and updated by itself | ![Airport-ATIS](https://img.shields.io/github/downloads/pmlgdfp/Airport-ATIS/total?label=) |
+| [Radar Clock](https://github.com/pmlgdfp/Radar-Clock) | The radar clock, in UTC | ![Radar-Clock](https://img.shields.io/github/downloads/pmlgdfp/Radar-Clock/total?label=) |
+| [Active Positions](https://github.com/pmlgdfp/Active-Positions) | Positions online and their frequencies | ![Active-Positions](https://img.shields.io/github/downloads/pmlgdfp/Active-Positions/total?label=) |
+| [Sensor Status](https://github.com/pmlgdfp/Sensor-Status) | State of the radars and other sensors | ![Sensor-Status](https://img.shields.io/github/downloads/pmlgdfp/Sensor-Status/total?label=) |
+| [Full Screen](https://github.com/pmlgdfp/Full-Screen) | EuroScope in full screen with the F11 key | ![Full-Screen](https://img.shields.io/github/downloads/pmlgdfp/Full-Screen/total?label=) |
+| [Radar Mouse](https://github.com/pmlgdfp/Radar-Mouse) | The mouse as on a radar system | ![Radar-Mouse](https://img.shields.io/github/downloads/pmlgdfp/Radar-Mouse/total?label=) |
+| Radar Keys | The F keys as on a radar keyboard |  |
+| Airline Callsigns | The radio names of the airlines that are missing |  |
 
 ### Tower and ground
 
-| Tool | What it does |
-|---|---|
-| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Electronic runway strips, for the tower |
-| [DEP ARR List](https://github.com/pmlgdfp/DEP-ARR-List) | Departures and arrivals on the ground radar |
-| [DEP ARR Timer](https://github.com/pmlgdfp/DEP-ARR-Timer) | Seconds until each arrival and since each departure |
-| [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | The Faro approach map on the ground radar |
-| [LPFR Slots](https://github.com/pmlgdfp/LPFR-Slots) | Take-off slots (CTOT) for Faro |
-| [LPFR Auto Clearance](https://github.com/pmlgdfp/LPFR-Auto-Clearance) | Squawk and level already given to the departures of Faro |
-| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | One more position at Faro: LPFR_TMA, 119.130 |
+| Tool | What it does | Downloads |
+|---|---|---|
+| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Electronic runway strips, for the tower | ![Runway-Sequence](https://img.shields.io/github/downloads/pmlgdfp/Runway-Sequence/total?label=) |
+| [DEP ARR List](https://github.com/pmlgdfp/DEP-ARR-List) | Departures and arrivals on the ground radar | ![DEP-ARR-List](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-List/total?label=) |
+| [DEP ARR Timer](https://github.com/pmlgdfp/DEP-ARR-Timer) | Seconds until each arrival and since each departure | ![DEP-ARR-Timer](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-Timer/total?label=) |
+| [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | The Faro approach map on the ground radar | ![LPFR-APP-Window](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=) |
+| [LPFR Slots](https://github.com/pmlgdfp/LPFR-Slots) | Take-off slots (CTOT) for Faro | ![LPFR-Slots](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Slots/total?label=) |
+| LPFR Auto Clearance | Squawk and level already given to the departures of Faro |  |
+| [LPFR TMA](https://github.com/pmlgdfp/LPFR-TMA) | One more position at Faro: LPFR_TMA, 119.130 | ![LPFR-TMA](https://img.shields.io/github/downloads/pmlgdfp/LPFR-TMA/total?label=) |
 
 ### Applications
 
-| Tool | What it does |
-|---|---|
-| [Airport Wind](https://github.com/pmlgdfp/Airport-Wind) | The runway wind in full screen |
-| [Runway Manager](https://github.com/pmlgdfp/Runway-Manager) | The timeline of the runway |
-| [Arrivals Departures](https://github.com/pmlgdfp/Arrivals-Departures) | The CDM lists of arrivals and departures |
+| Tool | What it does | Downloads |
+|---|---|---|
+| [Airport Wind](https://github.com/pmlgdfp/Airport-Wind) | The runway wind in full screen | ![Airport-Wind](https://img.shields.io/github/downloads/pmlgdfp/Airport-Wind/total?label=) |
+| [Runway Manager](https://github.com/pmlgdfp/Runway-Manager) | The timeline of the runway | ![Runway-Manager](https://img.shields.io/github/downloads/pmlgdfp/Runway-Manager/total?label=) |
+| [Arrivals Departures](https://github.com/pmlgdfp/Arrivals-Departures) | The CDM lists of arrivals and departures | ![Arrivals-Departures](https://img.shields.io/github/downloads/pmlgdfp/Arrivals-Departures/total?label=) |
 
 ## Step by step
 
