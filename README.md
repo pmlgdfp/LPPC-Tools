@@ -140,7 +140,7 @@ The package has all these tools, already switched on. Each one also has its own 
 
 | Tool | What it does | Downloads |
 |---|---|---|
-| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Electronic runway strips, for the tower | ![Runway-Sequence](https://img.shields.io/github/downloads/pmlgdfp/Runway-Sequence/total?label=) |
+| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Electronic strips for the tower: the parked aircraft in one list, the moving ones in the other | ![Runway-Sequence](https://img.shields.io/github/downloads/pmlgdfp/Runway-Sequence/total?label=) |
 | [DEP ARR List](https://github.com/pmlgdfp/DEP-ARR-List) | Departures and arrivals on the ground radar | ![DEP-ARR-List](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-List/total?label=) |
 | [DEP ARR Timer](https://github.com/pmlgdfp/DEP-ARR-Timer) | Seconds until each arrival and since each departure | ![DEP-ARR-Timer](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-Timer/total?label=) |
 | [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | The Faro approach map on the ground radar | ![LPFR-APP-Window](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=) |
@@ -161,7 +161,7 @@ The package has all these tools, already switched on. Each one also has its own 
 ### Starting at the tower
 
 1. Open the ground radar screen: the strips, the list, the timer and the APP window are already in place.
-2. Assume the flight and follow it on the strip, from **On Ground** to **Airborne**.
+2. Give the clearance with **CLR**, in the **DEP Sequence**. With **PUSH**, the strip goes to the **RWY Sequence**.
 
 ### Starting at the approach
 
@@ -200,7 +200,9 @@ The package has all these tools, already switched on. Each one also has its own 
 | `.LFRMSG` | Message Window. |
 | `.LFRMET` | METAR and TAF. |
 | `.LFRNOTAM` | NOTAM button. |
-| `.LFRSEQ` | Runway strips. |
+| `.LFRSEQ` | RWY Sequence: strips of the moving aircraft. |
+| `.LFRDSEQ` | DEP Sequence: strips of the parked departures. |
+| `.LFRVL` | V and L buttons on the arrivals of the RWY Sequence. |
 | `.LFRARR` | DEP / ARR List. |
 | `.LFRTIMER` | Timer. |
 | `.LFRTRF 315` | Aircraft beyond range, up to FL315. |

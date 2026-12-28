@@ -140,7 +140,7 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 
 | Ferramenta | O que faz | Descargas |
 |---|---|---|
-| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Fitas eletrónicas da pista, para a torre | ![Runway-Sequence](https://img.shields.io/github/downloads/pmlgdfp/Runway-Sequence/total?label=) |
+| [Runway Sequence](https://github.com/pmlgdfp/Runway-Sequence) | Fitas eletrónicas para a torre: os parados numa lista, os que mexem na outra | ![Runway-Sequence](https://img.shields.io/github/downloads/pmlgdfp/Runway-Sequence/total?label=) |
 | [DEP ARR List](https://github.com/pmlgdfp/DEP-ARR-List) | Partidas e chegadas no radar de solo | ![DEP-ARR-List](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-List/total?label=) |
 | [DEP ARR Timer](https://github.com/pmlgdfp/DEP-ARR-Timer) | Segundos até cada chegada e desde cada partida | ![DEP-ARR-Timer](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-Timer/total?label=) |
 | [LPFR APP Window](https://github.com/pmlgdfp/LPFR-APP-Window) | O mapa da aproximação de Faro no radar de solo | ![LPFR-APP-Window](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=) |
@@ -161,7 +161,7 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 ### Começar na torre
 
 1. Abre o ecrã do radar de solo: as fitas, a lista, o temporizador e a janela APP já estão no sítio.
-2. Assume o voo e segue-o na fita, do **On Ground** até ao **Airborne**.
+2. Dá a autorização com **CLR**, na **DEP Sequence**. Com o **PUSH**, a fita passa para a **RWY Sequence**.
 
 ### Começar na aproximação
 
@@ -200,7 +200,9 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 | `.LFRMSG` | Message Window. |
 | `.LFRMET` | METAR e TAF. |
 | `.LFRNOTAM` | Botão dos NOTAM. |
-| `.LFRSEQ` | Fitas da pista. |
+| `.LFRSEQ` | RWY Sequence: fitas dos aviões a mexer. |
+| `.LFRDSEQ` | DEP Sequence: fitas das partidas paradas. |
+| `.LFRVL` | Botões V e L nas chegadas da RWY Sequence. |
 | `.LFRARR` | DEP / ARR List. |
 | `.LFRTIMER` | Temporizador. |
 | `.LFRTRF 315` | Aviões fora do alcance, até FL315. |
