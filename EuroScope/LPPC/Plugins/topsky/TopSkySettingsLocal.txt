@@ -58,8 +58,15 @@ MSAW_Filter=1
 MSAW_AppInhibit=1
 Setup_Informed=*:VATZI:LPPT:1
 Setup_Informed=*:VATZI:LPCS:1
+//v226: esperas de Faro (AIP: GEBTI na pista 28, KOPAV na pista 10, GIMAL nas duas): cada ponto tem a sua Holding List, que abre sozinha quando se da uma espera la.
+//As posicoes (a primeira e a da lista geral) ficam ao lado da Departure List, sem tapar nada. As de Lisboa e do Porto continuam nas posicoes deles.
+List_Holding_Points=GEBTI,KOPAV,GIMAL
+List_Holding=570,410,570,50,570,50,570,230
 Setup_HideMap=ENVR\rivers
 [LPFR_APP]
+Setup_LoadMap=APPFAR\obst_faro
+Setup_LoadMap=APPFAR\rep_faro
+[LPFR_TMA]
 Setup_LoadMap=APPFAR\obst_faro
 Setup_LoadMap=APPFAR\rep_faro
 [LPPT_]

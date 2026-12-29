@@ -167,6 +167,13 @@ The package has all these tools, already switched on. Each one also has its own 
 
 1. Open the radar screen and use **Shortcut...** to open the windows.
 2. Click an aircraft to see the Extended Label and write to it.
+3. The holding lists of TopSky already have the points of Faro: **GEBTI**, **KOPAV** and **GIMAL**.
+
+### Runway alerts
+
+1. Ground Radar warns when an aircraft enters the runway without a clearance (**RWY INCURSION**) or takes off without one (**NO TOF CLR**).
+2. So that it knows who is cleared, drag the departure above the red strip when you tell it to line up, and click **T/O** when you clear the take-off.
+3. The buttons **RIM** and **CBM**, on the bar of the ground radar, switch the alerts off and on again.
 
 ### Connecting as LPFR_U_APP
 
@@ -187,6 +194,7 @@ The package has all these tools, already switched on. Each one also has its own 
 | Command | What it does |
 |---|---|
 | `.LFRDEP` | Departure List. |
+| `.LFRGDL` | Global Departure List: departures from aerodromes without a tower. |
 | `.LFRSECT` | Sector List. |
 | `.LFRETWR` | ETWR List. |
 | `.LFRTML` | Traffic Management List. |
@@ -202,7 +210,7 @@ The package has all these tools, already switched on. Each one also has its own 
 | `.LFRNOTAM` | NOTAM button. |
 | `.LFRSEQ` | RWY Sequence: strips of the moving aircraft. |
 | `.LFRDSEQ` | DEP Sequence: strips of the parked departures. |
-| `.LFRVL` | V and L buttons on the arrivals of the RWY Sequence. |
+| `.LFRVL` | V and L buttons on the arrivals and T/O on the departures of the RWY Sequence. |
 | `.LFRARR` | DEP / ARR List. |
 | `.LFRTIMER` | Timer. |
 | `.LFRTRF 315` | Aircraft beyond range, up to FL315. |
@@ -228,6 +236,8 @@ If none of this helps, open an **Issue** on the project page (https://github.com
 The package is in [`EuroScope`](EuroScope), with the folders as they are on the computer and without the programs, which come in the zip. The code of the plug-in is in [`src`](src).
 
 The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
+
+[`fontset.cpp`](installer/fontset.cpp) is what installs the font and checks that it is the one Windows uses.
 
 ## Licence
 

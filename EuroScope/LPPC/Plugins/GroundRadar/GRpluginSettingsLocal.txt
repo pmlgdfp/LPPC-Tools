@@ -74,3 +74,21 @@ Window_WindRose=10,0
 List_Stand=0
 List_Arrival=0
 List_Alerts=0
+
+// v227: avisos de pista ligados em Faro (a vACC so os tem em Lisboa e Porto), com as calhas da RWY Sequence a dizer quem esta autorizado.
+// RIM = RWY INCURSION; CBM = NO TOF CLR, NO TAXI CLR, NO PUSH CLR, HIGH SPEED... Cada um liga-se e desliga-se no botao da barra, a seguir a NORMAL. Para os tirar: apagar estas duas linhas.
+System_RIM=1
+System_CBM=1
+// Sem CONFLICT (dois avioes na pista, ou um na final com ela ocupada): em Faro o radar de solo nao mostra conflitos. Com estes valores nunca aparece. Para o ter: apagar as linhas RMCA.
+System_RMCA_RWY_Closure=1000
+System_RMCA_RWY_Closure_Info=1000
+System_RMCA_RWY_Closure_LVP=1000
+System_RMCA_RWY_Closure_LVP_Info=1000
+System_RMCA_APP_Distance=0.0
+System_RMCA_APP_Distance_Info=0.0
+System_RMCA_APP_Distance_LVP=0.0
+System_RMCA_APP_Distance_LVP_Info=0.0
+System_RMCA_APP_Time=0
+System_RMCA_APP_Time_Info=0
+System_RMCA_APP_Time_LVP=0
+System_RMCA_APP_Time_LVP_Info=0

@@ -167,6 +167,13 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 
 1. Abre o ecrã do radar e usa **Shortcut...** para abrir as janelas.
 2. Clica num avião para ver a Extended Label e escrever-lhe.
+3. As listas de espera do TopSky já trazem os pontos de Faro: **GEBTI**, **KOPAV** e **GIMAL**.
+
+### Avisos de pista
+
+1. O Ground Radar avisa quando um avião entra na pista sem autorização (**RWY INCURSION**) ou descola sem ela (**NO TOF CLR**).
+2. Para ele saber quem está autorizado, arrasta a partida para cima da fita vermelha quando a mandas alinhar e clica em **T/O** quando autorizas a descolagem.
+3. Os botões **RIM** e **CBM**, na barra do radar de solo, desligam e voltam a ligar os avisos.
 
 ### Ligar como LPFR_U_APP
 
@@ -187,6 +194,7 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 | Comando | O que faz |
 |---|---|
 | `.LFRDEP` | Departure List. |
+| `.LFRGDL` | Global Departure List: partidas de aeródromos sem torre. |
 | `.LFRSECT` | Sector List. |
 | `.LFRETWR` | ETWR List. |
 | `.LFRTML` | Traffic Management List. |
@@ -202,7 +210,7 @@ O pacote traz estas ferramentas todas, já ligadas. Cada uma também tem um proj
 | `.LFRNOTAM` | Botão dos NOTAM. |
 | `.LFRSEQ` | RWY Sequence: fitas dos aviões a mexer. |
 | `.LFRDSEQ` | DEP Sequence: fitas das partidas paradas. |
-| `.LFRVL` | Botões V e L nas chegadas da RWY Sequence. |
+| `.LFRVL` | Botões V e L nas chegadas e T/O nas partidas da RWY Sequence. |
 | `.LFRARR` | DEP / ARR List. |
 | `.LFRTIMER` | Temporizador. |
 | `.LFRTRF 315` | Aviões fora do alcance, até FL315. |
@@ -228,6 +236,8 @@ Se nada disto resolver, abre um **Issue** na página do projeto (https://github.
 O pacote está em [`EuroScope`](EuroScope), com as pastas como ficam no computador e sem os programas, que vêm no zip. O código do plugin está em [`src`](src).
 
 Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
+
+O [`fontset.cpp`](installer/fontset.cpp) é o que instala a letra e confirma que é a que o Windows usa.
 
 ## Licença
 
